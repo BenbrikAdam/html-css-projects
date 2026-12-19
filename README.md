@@ -44,4 +44,4 @@ Each project has its own folder and README file containing its description, tech
 
 ---
 
-**Author:** Front-End Development Student
+**Author:** Benbrik Adam Web Technologies Student
