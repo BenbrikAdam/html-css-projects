@@ -7,7 +7,7 @@ This repository is where I document my progress and practise front-end web devel
 
 I'm currently improving my skills in HTML5 and CSS3 by building websites and experimenting with different layouts, designs, and styling techniques.
 
-## Projects
+## Project
 
 ### 01. CasaCraft – Furniture Website
 
