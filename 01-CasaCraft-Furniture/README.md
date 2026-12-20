@@ -76,5 +76,7 @@ No additional installation is required.
 - Refine the design and user experience.
 
 ## Author
+
 Benbrik Adam
-Created as a personal learning project while studying front-end web development.
+
+Created as a personal learning project while studying software development.
