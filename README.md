@@ -30,6 +30,17 @@ My second HTML and CSS project. A restaurant landing page showcasing special dis
 
 [View Bone & Barrel Project](./02-Bone-and-Barrel/)
 
+### 03. SmileCraft Dental – Dental Clinic Website
+
+My third HTML and CSS project. A modern dental clinic website featuring dental services, doctor profiles, patient reviews, and an appointment request form.
+
+- **Technologies:** HTML5, CSS3
+- **Concepts:** Flexbox, CSS Grid, CSS Transitions, Hover Effects, HTML Forms
+- **Status:** Learning project
+- **Responsiveness:** Not responsive yet
+
+[View SmileCraft Dental Project](./03-SmileCraft-Dental/)
+
 ## Technologies & Skills
 
 - HTML5
@@ -37,6 +48,7 @@ My second HTML and CSS project. A restaurant landing page showcasing special dis
 - Flexbox
 - CSS Grid
 - CSS Transitions
+- HTML Forms
 - Responsive Web Design (currently learning)
 
 ## Goals
