@@ -1,8 +1,9 @@
-# SmileCraft Dental – Dental Clinic Website
 
-SmileCraft Dental is my third HTML and CSS project, created as part of my journey into software development.
+# Bone & Barrel – Restaurant Website
 
-The website is a dental clinic landing page concept designed to showcase dental services, introduce doctors, display patient reviews, and provide an appointment request form.
+Bone & Barrel is my second HTML and CSS project, created as part of my journey into software development.
+
+The website is a restaurant landing page concept designed to showcase special dishes, food services, chefs, and customer reviews.
 
 > **Project Status: Learning Project / Test**
 >
@@ -15,32 +16,27 @@ The website is a dental clinic landing page concept designed to showcase dental 
 - Flexbox
 - CSS Grid
 - CSS Transitions
-- HTML Forms
 
 ## Website Sections
 
-- Header with navigation and appointment button
-- Hero section introducing the dental clinic
-- Clinic highlights and information
-- Dental services with descriptions and prices
-- Doctors presentation with profiles
-- Patient reviews and testimonials
-- Appointment request form
-- Footer with contact information and useful links
+- Hero section with navigation
+- Special dishes with descriptions, prices, and ratings
+- Healthy food presentation
+- Food ordering steps
+- Chef presentation
+- Customer reviews
+- Footer with useful links
 
 ## Project Structure
 
 ```text
-03-SmileCraft-Dental/
+Bone-and-Barrel/
 │
 ├── index.html
 ├── style.css
 ├── README.md
 │
-├── images/
-│   └── ...
-│
-└── screenshots/
+└── images/
     └── ...
 ```
 
@@ -55,13 +51,9 @@ No additional installation is required.
 ## Screenshots
 
 ![Screenshot 1](./screenshots/screenshot1.png)
-
 ![Screenshot 2](./screenshots/screenshot2.png)
-
 ![Screenshot 3](./screenshots/screenshot3.png)
-
 ![Screenshot 4](./screenshots/screenshot4.png)
-
 ![Screenshot 5](./screenshots/screenshot5.png)
 
 ## What I Practised
@@ -70,7 +62,6 @@ No additional installation is required.
 - Creating layouts with CSS Grid and Flexbox.
 - Working with margins, padding, and alignment.
 - Styling buttons, cards, and navigation elements.
-- Creating and styling HTML forms with labels and input fields.
 - Adding hover effects and CSS transitions.
 - Organising website assets such as images.
 
@@ -78,7 +69,7 @@ No additional installation is required.
 
 - Make the website fully responsive.
 - Improve the mobile and tablet layouts.
-- Add JavaScript functionality to the appointment form.
+- Add JavaScript functionality, such as a working shopping cart.
 - Improve accessibility and navigation.
 - Refine the design and user experience.
 
