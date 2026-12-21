@@ -1,52 +1,56 @@
 # SmileCraft Dental – Dental Clinic Website
 
-SmileCraft Dental is my third HTML and CSS project. It is a modern dental clinic website designed to showcase dental services, introduce doctors, display patient reviews, and provide an appointment request form.
+SmileCraft Dental is my third HTML and CSS project, created as part of my journey into software development.
 
-## Features
+The website is a dental clinic landing page concept designed to showcase dental services, introduce doctors, display patient reviews, and provide an appointment request form.
 
-- Navigation bar with links to different sections.
-- Hero section introducing the dental clinic.
-- Experience and clinic highlights.
-- Dental services with descriptions and starting prices.
-- Doctors section with profiles and information.
-- Patient reviews and testimonials.
-- Appointment request form with different input fields.
-- Footer with contact information and quick links.
-- Hover effects and smooth scrolling.
+> **Project Status: Learning Project / Test**
+>
+> This project was built for practice and learning purposes. The current version is designed primarily for **PC/Desktop screens** and has not yet been fully tested or optimized for tablets and mobile devices.
 
-## Technologies
+## Technologies Used
 
 - HTML5
 - CSS3
-
-## Concepts Practised
-
-- CSS Grid
 - Flexbox
+- CSS Grid
 - CSS Transitions
-- Hover Effects
-- CSS Box Model
-- Form Elements and Labels
-- Image Styling
-- Layout Alignment and Spacing
+- HTML Forms
+
+## Website Sections
+
+- Header with navigation and appointment button
+- Hero section introducing the dental clinic
+- Clinic highlights and information
+- Dental services with descriptions and prices
+- Doctors presentation with profiles
+- Patient reviews and testimonials
+- Appointment request form
+- Footer with contact information and useful links
 
 ## Project Structure
 
 ```text
 03-SmileCraft-Dental/
+│
 ├── index.html
 ├── style.css
 ├── README.md
+│
 ├── images/
+│   └── ...
+│
 └── screenshots/
+    └── ...
 ```
 
 ## How to View the Project
 
 1. Download or clone this repository.
-2. Open the `03-SmileCraft-Dental` folder.
+2. Open the project folder.
 3. Open `index.html` in your browser.
 
+No additional installation is required.
 
 ## Screenshots
 
@@ -60,19 +64,26 @@ SmileCraft Dental is my third HTML and CSS project. It is a modern dental clinic
 
 ![Screenshot 5](./screenshots/screenshot5.png)
 
+## What I Practised
+
+- Structuring web pages using HTML.
+- Creating layouts with CSS Grid and Flexbox.
+- Working with margins, padding, and alignment.
+- Styling buttons, cards, and navigation elements.
+- Creating and styling HTML forms with labels and input fields.
+- Adding hover effects and CSS transitions.
+- Organising website assets such as images.
 
 ## Future Improvements
 
-- Make the website fully responsive for mobile, tablet, and desktop screens.
+- Make the website fully responsive.
+- Improve the mobile and tablet layouts.
 - Add JavaScript functionality to the appointment form.
-- Improve accessibility and user experience.
+- Improve accessibility and navigation.
+- Refine the design and user experience.
 
-## Project Status
+## Author
 
-Learning project – HTML and CSS.
+Benbrik Adam
 
-**Responsiveness:** Not responsive yet.
-
----
-
-**Author:** Benbrik Adam — Software Development Student
+Created as a personal learning project while studying software development.
