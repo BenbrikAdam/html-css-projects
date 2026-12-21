@@ -1,13 +1,12 @@
-
 # CasaCraft – Furniture Website
 
-CasaCraft is my first HTML and CSS project, created as part of my journey into front-end web development.
+CasaCraft is my first HTML and CSS project, created as part of my journey into software development.
 
-The website is a furniture and interior design concept that showcases different furniture categories, services, and design ideas.
+The website is a furniture and interior design concept designed to showcase different furniture categories, services, partner brands, and interior design ideas.
 
 > **Project Status: Learning Project / Test**
 >
-> This is an early test project built for practice and learning purposes. The current version is designed for **PC/Desktop screens only** and is **not responsive yet**. The layout may not display correctly on tablets and mobile devices.
+> This project was built for practice and learning purposes. The current version is designed primarily for **PC/Desktop screens** and has not yet been fully tested or optimized for tablets and mobile devices.
 
 ## Technologies Used
 
@@ -23,14 +22,14 @@ The website is a furniture and interior design concept that showcases different 
 - About section
 - Interior design examples
 - Furniture categories
-- Video section
+- Video presentation section
 - Services section
 - Footer with useful links and social media icons
 
 ## Project Structure
 
 ```text
-CasaCraft/
+01-CasaCraft-Furniture/
 │
 ├── index.html
 ├── style.css
@@ -39,7 +38,10 @@ CasaCraft/
 ├── images/
 │   └── ...
 │
-└── videos/
+├── videos/
+│   └── ...
+│
+└── screenshots/
     └── ...
 ```
 
@@ -54,19 +56,25 @@ No additional installation is required.
 ## Screenshots
 
 ![Screenshot 1](./screenshots/screenshot1.png)
+
 ![Screenshot 2](./screenshots/screenshot2.png)
+
 ![Screenshot 3](./screenshots/screenshot3.png)
+
 ![Screenshot 4](./screenshots/screenshot4.png)
+
 ![Screenshot 5](./screenshots/screenshot5.png)
+
 ![Screenshot 6](./screenshots/screenshot6.png)
 
 ## What I Practised
 
-- Writing HTML page structures.
+- Structuring web pages using HTML.
 - Styling websites with CSS.
-- Working with Flexbox and CSS Grid.
-- Organising website assets such as images and videos.
+- Creating layouts with Flexbox and CSS Grid.
+- Working with margins, padding, and alignment.
 - Building a multi-section landing page.
+- Organising website assets such as images and videos.
 
 ## Future Improvements
 
